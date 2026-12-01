@@ -18,7 +18,7 @@
 ---
 ## 📍DEMOS DE USO Y LOCALIZACIÓN 
 
-<img width="1710" height="1112" alt="Captura de pantalla 2026-12-01 a las 10 46 21 a  m" src="https://github.com/user-attachments/assets/9d11c1d2-aa68-4397-9be3-1ed37c8238fe" />
+<img width="1710" height="1112" alt="Captura de pantalla 2026-12-01 a las 11 22 36 a  m" src="https://github.com/user-attachments/assets/f79e53f0-e851-4b35-b54c-f6e421250a68" />
 
 ---
 
