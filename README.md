@@ -35,7 +35,7 @@
 
 ## 🎬 DEMO EN VIDEO
 
-https://github.com/user-attachments/assets/26459d5e-a103-4987-9f10-c07fac5e6bb7
+https://github.com/user-attachments/assets/c166e5fb-354c-4010-8ff9-180718af9b2c
 
 ## 📊 DATOS OBTENIDOS
 
