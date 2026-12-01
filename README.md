@@ -1,45 +1,6 @@
-                                                                                                                           
-                                                                                                                           
-                                                                                                                           
-                ,█M                                                           █▌                                           
-                █▀                                                              ██                                         
-              ,█▌                                                                 █▌                                       
-             ▓█          █▌                    ▄██▌                    ██µ         ▀▌                                      
-            ▓█         ██                      ▓██▌                      ▀▌         █▌                                     
-           ▄█         █▌                       ▓██▌             ,         ██         ▀█                                    
-           █         █▌         █▀             ▓██▌  J██        ██         ▀█          █▄                                  
-          ██        █▌         █▌         ██ ██▓██▌  J██          █▄        ██       ² █                                   
-          █         █         █╚          ██ █████▌  J██           █▄        ██        █▌                                  
-         █▌        ██        ██           ██ ██▓████████            █         █        █▌                                  
-         ██        █         █            ████████▌  J██            █▌        █         █                                  
-         █▌        █        ▀▌            ██   █▐▌ ██J██            █▌        █▌        █                                  
-         █▌        █        ▐█            ██ ▄ ██▌ █▌J██            █▌        █▄        █                                  
-         ██        █         █            ██ █▌▌▐▌╙█▌ ▀▀            █┐        █        █                                   
-         ▀▌        █▌        █▌           ██ ████▌ ██              ██        ▓▌        █▌                                  
-          █         █         ▀▌             █▌ ▐▌      ███       ▓█         █         █                                   
-          █▌        ▐█         ██            ██ ▐▌     ████      █▀         ██        █▌                                   
-           ██        ██         ╙█═         ▓─██▐██████████▌    ██         █▌         █                                    
-            █▄        ▀█                    █▌███▌ █   ████               ██         █╝                                    
-             █▄         ▀▌                  ▓W██▐▌██    ███             ▓█╨         █▀                                     
-              ██         ▌█                     ╟▌ ▀      L            ██         ╥█Γ                                      
-               ██                               ██¿                              █▀                                        
-                ╙██                            ██▌█                            ▄██                                         
-                  █F                          ,█▀▌▓▌                           █                                           
-                                              █ ▀▌ █▄                                                                      
-                                             █▌ ▀▌  █                                                                      
-                                            J████▌███▌                                                                     
-                                            █  █████ █▄         [*] Created By : @h4ckzu5                                  
-                                           █▌   ▓▌    █                                                                    
-                                          ▐██████▌█████▌         ➤ Instagram : instagram.com/h4ckzu5                       
-                                          █ ██▌ ▓▌ ,██└█▌        ➤ Telegram  : t.me/h4ckzu5                                
-                                         █▀    ████╙    █        ➤ Github    : github.com/h4ckzu5                          
-                                        ▄████████████████▌       ➤ Twitter   : twitter.com/h4ckzu5                                     
-                                        █  ▀██  █▌  ▓██  █▌      ➤ Pastebin  : pastebin.com/u/h4ckzu5                      
-                                       `╙     ███▌██▀     ▌      ➤ Youtube   : youtube.com/channel/UC5CeFpZY5Tckg5BaV80e5Qw 
-                                                ██                                                                         
-                                                █▌              [*] Geo-IMSI-HLR : Versión 3.0 - Beta.1                                    
+                            
 
-# 🚨 Geo-IMSI-HLR
+# 🚨 Nexus_GeoInt
 
 - Valida y obtiene información del número (HLR/IMSI)
 
@@ -47,64 +8,38 @@
 
 - Envía alertas a Telegram con la Geolocalizacion
 
-- Muestra información de IP, User-Agent y coordenadas
+- Muestra información, User-Agent y coordenadas
 
 - Activa alertas visuales locales cuando se recibe la ubicación
 
-- Rastreo completo y visualización inmediata: control total desde tu terminal  
+- Rastreo completo y visualización inmediata: control total desde la web  
 
-<pre>
-                    ╔═════════════╦═══════════════════════════════════╦═══════════╗
-                    |    H L R    |   Registro de Ubicación Celular   |  I M S I  |
-                    ╚═════════════╩═══════════════════════════════════╩═══════════╝</pre>
+
+---
+## 📍DEMOS DE USO Y LOCALIZACIÓN 
+
+<img width="1710" height="1112" alt="Captura de pantalla 2026-12-01 a las 10 46 21 a  m" src="https://github.com/user-attachments/assets/9d11c1d2-aa68-4397-9be3-1ed37c8238fe" />
 
 ---
 
-## 🚀 Última actualización: Versión 3.0 - Beta.1
-- 🎉 Interfaz más amigable.  
-- 😲 Experiencia rápida y confiable, lista para demos y pruebas educativas. 
-
-<img width="1280" height="720" alt="imagen" src="https://github.com/user-attachments/assets/fe1b26c1-1ef6-40c4-aac3-84e9b38a8c56" />
+<img width="1710" height="1112" alt="Captura de pantalla 2026-12-01 a las 10 33 31 a  m" src="https://github.com/user-attachments/assets/a13f9629-b984-4084-bc4f-b019fb67880c" />
 
 ---
 
-## 📍 LOCALIZACIÓN EXITOSA
-
-<img width="1600" height="900" alt="Captura" src="https://github.com/user-attachments/assets/92c37aca-3ef7-4104-bd64-5e5803546321" />
+<img width="1710" height="1112" alt="Captura de pantalla 2026-12-01 a las 10 36 09 a  m" src="https://github.com/user-attachments/assets/08cb7f0d-162f-4664-a4d7-20888d254ea7" />
 
 ---
+
+<img width="1710" height="1112" alt="Captura de pantalla 2026-12-01 a las 10 37 46 a  m" src="https://github.com/user-attachments/assets/2808a987-7970-476b-9b12-bf4e8182004f" />
+
 
 ## 🎬 DEMO EN VIDEO
 
-
-https://github.com/user-attachments/assets/764fc16d-8932-4567-98fe-93ef5ee667b6
-
-
-
----
+https://github.com/user-attachments/assets/26459d5e-a103-4987-9f10-c07fac5e6bb7
 
 ## 📊 DATOS OBTENIDOS
 
-<img width="710" height="413" alt="Datos" src="https://github.com/user-attachments/assets/c99b85b0-9a2a-4599-a939-3d93bd5dbd03" />
-
----
-
-## 📤 ENVÍO Y USO DESDE TELEGRAM
-
-<img width="541" height="868" alt="Captura de pantalla_20260121_224132" src="https://github.com/user-attachments/assets/82f95968-686b-4b43-81cc-864e8fe3d1f8" />
-
----
-
-## 🌐 Geolocalización en Tiempo Real con Bot de Telegram
-
-> Podrás monitorearlo directamente desde el navegador con su dashboard.  
-<img width="1600" height="900" alt="Captura de pantalla_20260121_224456" src="https://github.com/user-attachments/assets/b0a62755-34d8-497d-ae97-f319a1ee4132" />
-
-## 🎬 DEMO EN VIDEO
-
-https://github.com/user-attachments/assets/8d6fe8ee-e2f7-453b-b634-c281fb9393f7
-
-
+<img width="1710" height="1112" alt="Captura de pantalla 2026-12-01 a las 10 37 01 a  m" src="https://github.com/user-attachments/assets/d730acbb-3c41-4671-a6e9-e6a7af18713d" />
 
 ---
 
@@ -115,8 +50,8 @@ https://github.com/user-attachments/assets/8d6fe8ee-e2f7-453b-b634-c281fb9393f7
 - 👤 Extrae el **Nombre** registrado con ese **Numero**. 
 - 🤖 Integración completa con **Telegram** para envío automatizado de resultados.
 - 🧪 Pensado para **OSINT**, **pentesting** y **análisis forense**.
-- 🧩 Interfaz gráfica local basada en Flask.
-- 🌐 Modo Web o la app de Telegram.
+- 🧩 Interfaz gráfica local.
+- 🌐 Modo Web o Telegram.
 
 ---
 
