@@ -1,121 +1,83 @@
-
-<div align="center">
-
-# 🚨 NEXUS_GEOINT
-
-### ADVANCED TELEPHONE INTELLIGENCE PLATFORM
-
-**Conecta. Consulta. Analiza.**
-
-Una plataforma que integra análisis telefónico, automatización y visualización de información en tiempo real.
-
-<br>
-
-<img src="https://img.shields.io/badge/macOS-007AFF?style=for-the-badge&logo=apple&logoColor=white" alt="macOS">
-<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
-<img src="https://img.shields.io/badge/Web%20Interface-7B61FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web Interface">
-<img src="https://img.shields.io/badge/OSINT-FFB000?style=for-the-badge&logo=target&logoColor=black" alt="OSINT">
-
-</div>
-
----
-
-## 📑 Contenido
-
-- [🎬 Demostración en video](#-demostración-en-video)
-- [📍 Demostraciones de uso](#-demostraciones-de-uso)
-- [📊 Datos obtenidos](#-datos-obtenidos)
-- [💻 Aplicación de escritorio](#-aplicación-de-escritorio)
-- [🛠️ Características](#️-características)
-- [⚠️ Aviso](#️-aviso)
-- [✉️ Contacto](#️-contacto)
-
----
-
-## 🎬 DEMOSTRACIÓN EN VIDEO
-
-Conoce la interfaz y el funcionamiento de Nexus_GeoInt.
-
-https://github.com/user-attachments/assets/c166e5fb-354c-4010-8ff9-180718af9b2c
-
----
-
-## 📍 DEMOSTRACIONES DE USO
-
-### Interfaz y visualización de ubicación
-
-<img width="100%" alt="Demostración de la interfaz y ubicación" src="https://github.com/user-attachments/assets/f79e53f0-e851-4b35-b54c-f6e421250a68">
-
----
-
-<img width="100%" alt="Vista de la aplicación" src="https://github.com/user-attachments/assets/a13f9629-b984-4084-bc4f-b019fb67880c">
-
----
-
-<img width="100%" alt="Panel de la aplicación" src="https://github.com/user-attachments/assets/08cb7f0d-162f-4664-a4d7-20888d254ea7">
-
----
-
-<img width="100%" alt="Visualización de resultados" src="https://github.com/user-attachments/assets/2808a987-7970-476b-9b12-bf4e8182004f">
-
----
-
-## 📊 DATOS OBTENIDOS
-
-Consulta y visualización de la información recibida por la plataforma.
-
-<img width="100%" alt="Datos obtenidos en Nexus_GeoInt" src="https://github.com/user-attachments/assets/d730acbb-3c41-4671-a6e9-e6a7af18713d">
-
----
-
-## 💻 APLICACIÓN DE ESCRITORIO
-
-### ¡Nexus_GeoInt también tiene versión para macOS! 🎉
-
-Utiliza la aplicación de escritorio desde tu equipo Mac mediante el instalador `.dmg`.
-
-<div align="center">
-
-<img src="https://github.com/user-attachments/assets/9fe4e805-89fb-4b95-908d-f7a4982ad7b6" width="100%" alt="Nexus_GeoInt para macOS">
-
-</div>
-
----
-
-## 🛠️ CARACTERÍSTICAS
-
-- 📲 **Análisis telefónico:** consultas de números móviles e información HLR mediante servicios compatibles.
-- 🌍 **Geolocalización:** procesamiento de datos de ubicación autorizados mediante APIs externas.
-- 🤖 **Comunicación automatizada:** integración con Telegram para el envío y recepción de resultados.
-- 🧪 **Herramientas OSINT:** organización y análisis de información procedente de fuentes autorizadas.
-- 🗺️ **Visualización interactiva:** representación cartográfica de las ubicaciones recibidas.
-- 🖥️ **Entorno multiplataforma:** panel web local y aplicación de escritorio para macOS.
-
----
-
-## ⚠️ AVISO
-
-Esta herramienta está destinada a fines educativos, investigación técnica y auditorías debidamente autorizadas.
-
-Las consultas y el tratamiento de datos deben realizarse respetando la privacidad, los permisos correspondientes y la legislación aplicable.
-
-El uso de la aplicación es responsabilidad exclusiva de quien la ejecuta.
-
----
-
-## ✉️ CONTACTO
-
-**Proyecto desarrollado por h4ckzu5**
-
-- 📧 Telegram: [@h4ckzu5](https://t.me/h4ckzu5)
-- 🕷 GitHub: [github.com/h4ckzu5](https://github.com/h4ckzu5)
-
----
-
-<div align="center">
-
-### NEXUS_GEOINT
-
-**Conecta. Consulta. Analiza.**
-
-</div>
+\# \<p align="center">NEXUS_GEOINT\</p>\
+\
+\<p align="center">\
+&#x20; \<strong>ADVANCED TELEPHONE INTELLIGENCE PLATFORM\</strong>\
+\</p>\
+\
+\<h3 align="center">Conecta. Consulta. Analiza.\</h3>\
+\
+\<p align="center">\
+&#x20; Una plataforma que integra análisis telefónico, automatización y visualización de información en tiempo real.\
+\</p>\
+\
+\<p align="center">\
+&#x20; \<img src="https\://img.shields.io/badge/macOS-007AFF?style=for-the-badge&logo=apple&logoColor=white">\
+&#x20; \<img src="https\://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white">\
+&#x20; \<img src="https\://img.shields.io/badge/Web%20Interface-7B61FF?style=for-the-badge&logo=googlechrome&logoColor=white">\
+&#x20; \<img src="https\://img.shields.io/badge/OSINT-FFB000?style=for-the-badge&logo=target&logoColor=black">\
+\</p>\
+\
+\---\
+\
+\## 🎬 DEMO EN VIDEO\
+\
+https\://github.com/user-attachments/assets/c166e5fb-354c-4010-8ff9-180718af9b2c\
+\
+\---\
+\
+\## 📍DEMOS DE USO Y LOCALIZACIÓN \
+\
+\<img width="1710" height="1112" alt="Captura de pantalla 2026-12-01 a las 11 22 36 a  m" src="https\://github.com/user-attachments/assets/f79e53f0-e851-4b35-b54c-f6e421250a68" />\
+\
+\---\
+\
+\<img width="1710" height="1112" alt="Captura de pantalla 2026-12-01 a las 10 33 31 a  m" src="https\://github.com/user-attachments/assets/a13f9629-b984-4084-bc4f-b019fb67880c" />\
+\
+\---\
+\
+\<img width="1710" height="1112" alt="Captura de pantalla 2026-12-01 a las 10 36 09 a  m" src="https\://github.com/user-attachments/assets/08cb7f0d-162f-4664-a4d7-20888d254ea7" />\
+\
+\---\
+\
+\<img width="1710" height="1112" alt="Captura de pantalla 2026-12-01 a las 10 37 46 a  m" src="https\://github.com/user-attachments/assets/2808a987-7970-476b-9b12-bf4e8182004f" />\
+\
+\## 📊 DATOS OBTENIDOS\
+\
+\<img width="1710" height="1112" alt="Captura de pantalla 2026-12-01 a las 10 37 01 a  m" src="https\://github.com/user-attachments/assets/d730acbb-3c41-4671-a6e9-e6a7af18713d" />\
+\
+\---\
+\
+\## 🎉🎉Ya tenemos aplicación 🎉🎉\
+Control desde tu equipo: 🖥️ 💻 🍎 utiliza la aplicación de escritorio para macOS mediante su instalador .dmg.\
+\
+https\://github.com/user-attachments/assets/9fe4e805-89fb-4b95-908d-f7a4982ad7b6\
+\
+\---\
+\
+\## 🛠️ Características\
+\
+\- 📲 Consultas de \*\*información\*\* telefónica: análisis de números móviles y consultas HLR.\
+\- 🌍 Geolocalización mediante \*\*APIs\*\* externas: procesamiento y visualización de datos de \*\*ubicación\*\* autorizados.\
+\- 👤 Identificación telefónica: consulta de información asociada a \*\*números\*\* mediante servicios compatibles, cuando esté disponible.\
+\- 🤖 Integración con Telegram: comunicación \*\*automatizada y recepción de resultados\*\*.\
+\- 🧪 Análisis \*\*OSINT\*\*: recopilación y organización de información procedente de fuentes autorizadas.\
+\- 🧩 Interfaz gráfica local: \*\*panel de control\*\* para ejecutar consultas y visualizar resultados.\
+\- 🌐 Doble modalidad de operación: \*\*interfaz web\*\* y \*\*aplicación .dmg\*\*.\
+\- 🗺️ Visualización cartográfica: presentación de ubicaciones recibidas en un mapa interactivo.\
+\
+\---\
+\
+\## ⚠️ Aviso\
+\
+Esta herramienta está pensada para fines \*\*educativos y de auditoría autorizada\*\*.  \
+El mal uso es \*\*responsabilidad exclusiva del usuario\*\*.\
+\
+\---\
+\
+\## ✉️ Contacto\
+\
+\> Proyecto desarrollado por \*\*h4ckzu5\*\*  \
+📧 Telegram: [@h4ckzu5]\(https\://t.me/h4ckzu5)  \
+🕷 GitHub: [github.com/h4ckzu5]\(https\://github.com/h4ckzu5)\
+\
+&#x20;tu dime que puedo agregar o mejorar y pasame el code completo
