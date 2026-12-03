@@ -1,18 +1,23 @@
                             
 
-# 🚨 Nexus_GeoInt
+# <p align="center">NEXUS_GEOINT</p>
 
-- Valida y obtiene información del número (HLR/IMSI)
+<p align="center">
+  <strong>ADVANCED TELEPHONE INTELLIGENCE PLATFORM</strong>
+</p>
 
-- Geolocaliza la posición en tiempo real
+<h3 align="center">Conecta. Consulta. Analiza.</h3>
 
-- Envía alertas a Telegram con la Geolocalizacion
+<p align="center">
+  Una plataforma que integra análisis telefónico, automatización y visualización de información en tiempo real.
+</p>
 
-- Muestra información, User-Agent y coordenadas
-
-- Activa alertas visuales locales cuando se recibe la ubicación
-
-- Rastreo completo y visualización inmediata: control total desde la web  
+<p align="center">
+  <img src="https://img.shields.io/badge/macOS-007AFF?style=for-the-badge&logo=apple&logoColor=white">
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white">
+  <img src="https://img.shields.io/badge/Web%20Interface-7B61FF?style=for-the-badge&logo=googlechrome&logoColor=white">
+  <img src="https://img.shields.io/badge/OSINT-FFB000?style=for-the-badge&logo=target&logoColor=black">
+</p>
 
 ---
 
@@ -44,7 +49,8 @@ https://github.com/user-attachments/assets/c166e5fb-354c-4010-8ff9-180718af9b2c
 
 ---
 
-## 🖥️ 💻 🍎 Ya tenemos aplicación en .dmg esperemos les guste y le den compartir
+## 🎉🎉Ya tenemos aplicación 🎉🎉
+Control desde tu equipo: 🖥️ 💻 🍎 utiliza la aplicación de escritorio para macOS mediante su instalador .dmg.
 
 https://github.com/user-attachments/assets/9fe4e805-89fb-4b95-908d-f7a4982ad7b6
 
@@ -52,13 +58,14 @@ https://github.com/user-attachments/assets/9fe4e805-89fb-4b95-908d-f7a4982ad7b6
 
 ## 🛠️ Características
 
-- 📲 Detección HLR (Home Location Register) de números móviles.
-- 🌍 Geolocalización mediante APIs externas.
-- 👤 Extrae el **Nombre** registrado con ese **Numero**. 
-- 🤖 Integración completa con **Telegram** para envío automatizado de resultados.
-- 🧪 Pensado para **OSINT**, **pentesting** y **análisis forense**.
-- 🧩 Interfaz gráfica local.
-- 🌐 Modo Web o Telegram.
+- 📲 Consultas de **información** telefónica: análisis de números móviles y consultas HLR.
+- 🌍 Geolocalización mediante **APIs** externas: procesamiento y visualización de datos de **ubicación** autorizados.
+- 👤 Identificación telefónica: consulta de información asociada a **números** mediante servicios compatibles, cuando esté disponible.
+- 🤖 Integración con Telegram: comunicación **automatizada y recepción de resultados**.
+- 🧪 Análisis **OSINT**: recopilación y organización de información procedente de fuentes autorizadas.
+- 🧩 Interfaz gráfica local: **panel de control** para ejecutar consultas y visualizar resultados.
+- 🌐 Doble modalidad de operación: **interfaz web** y **aplicación .dmg**.
+- 🗺️ Visualización cartográfica: presentación de ubicaciones recibidas en un mapa interactivo.
 
 ---
 
