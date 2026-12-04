@@ -1,4 +1,6 @@
-# <p align="center">NEXUS_GEOINT</p>
+ <p align="center">   <img width="120" alt="NexusGeoInt_icon" src="https://github.com/user-attachments/assets/35ab766b-3da1-4283-911b-65d9702158f9"> </p>
+
+<h1 align="center">NEXUS_GEOINT</h1>
 
 <p align="center">
   <strong>ADVANCED TELEPHONE INTELLIGENCE PLATFORM</strong>
@@ -16,7 +18,6 @@
   <img src="https://img.shields.io/badge/Web%20Interface-7B61FF?style=for-the-badge&logo=googlechrome&logoColor=white">
   <img src="https://img.shields.io/badge/OSINT-FFB000?style=for-the-badge&logo=target&logoColor=black">
 </p>
-
 ---
 
 ## 🎬 DEMO EN VIDEO
