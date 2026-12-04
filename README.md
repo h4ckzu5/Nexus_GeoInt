@@ -127,25 +127,11 @@ Tu contribución nos ayuda a mantener el proyecto, desarrollar nuevas funcionali
 
 ---
 
-### 🏦 Donaciones por transferencia bancaria (SPEI)
+### 🏦 Donaciones por SPEI
 
-<table>
-<tr>
-<td align="center">
+**Institución:** Medá (IFPE) · **Proveedor:** STP
 
-### 🇲🇽 Transferencia SPEI
-
-**Institución:** Medá (IFPE)
-
-**Proveedor de SPEI:** STP
-
-**CLABE interbancaria:**
-
-`646180191200470021`
-
-</td>
-</tr>
-</table>
+**CLABE:** `646180191200470021`
 
 ---
 
