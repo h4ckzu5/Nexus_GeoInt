@@ -115,7 +115,7 @@ Tu contribución nos ayuda a mantener el proyecto, desarrollar nuevas funcionali
 
 <img src="https://github.com/user-attachments/assets/a82e9728-3efd-4d33-9951-22c8705f73c4" width="180" alt="QR USDT">
 
-**Red: TRON (TRC20)**
+**Red: TRX (TRC20)**
 
 **Dirección:**
 
