@@ -98,9 +98,9 @@ Tu contribución nos ayuda a mantener el proyecto, desarrollar nuevas funcionali
 <tr>
 <td align="center" width="50%">
 
-### ₿ Bitcoin (BTC)
+<h3>₿ Bitcoin (BTC)</h3>
 
-<img width="560" height="565" alt="btc" src="https://github.com/user-attachments/assets/48b9f936-e15f-4e02-9e70-e339785f9da5" /> " width="220" alt="QR Bitcoin">
+<img src="https://github.com/user-attachments/assets/48b9f936-e15f-4e02-9e70-e339785f9da5" width="180" alt="QR Bitcoin">
 
 **Red: Bitcoin (BTC)**
 
@@ -111,9 +111,9 @@ Tu contribución nos ayuda a mantener el proyecto, desarrollar nuevas funcionali
 </td>
 <td align="center" width="50%">
 
-### ₮ Tether (USDT)
+<h3>₮ Tether (USDT)</h3>
 
-<img width="560" height="565" alt="usdt-trx" src="https://github.com/user-attachments/assets/a82e9728-3efd-4d33-9951-22c8705f73c4" /> " width="220" alt="QR USDT">
+<img src="https://github.com/user-attachments/assets/a82e9728-3efd-4d33-9951-22c8705f73c4" width="180" alt="QR USDT">
 
 **Red: TRON (TRC20)**
 
