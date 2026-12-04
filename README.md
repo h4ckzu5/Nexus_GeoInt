@@ -127,4 +127,26 @@ Tu contribución nos ayuda a mantener el proyecto, desarrollar nuevas funcionali
 
 ---
 
+### 🏦 Donaciones por transferencia bancaria (SPEI)
+
+<table>
+<tr>
+<td align="center">
+
+### 🇲🇽 Transferencia SPEI
+
+**Institución:** Medá (IFPE)
+
+**Proveedor de SPEI:** STP
+
+**CLABE interbancaria:**
+
+`646180191200470021`
+
+</td>
+</tr>
+</table>
+
+---
+
 **¡Gracias por apoyar el desarrollo de NEXUS_GEOINT!** 💖🚀
