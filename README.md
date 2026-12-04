@@ -4,7 +4,7 @@
   <strong>ADVANCED TELEPHONE INTELLIGENCE PLATFORM</strong>
 </p>
 
-<h3 align="center">Conecta. Consulta. Analiza.</h3>
+<h3 align="center">Conecta, Consulta, Localiza y Analiza.</h3>
 
 <p align="center">
   Una plataforma que integra análisis telefónico, automatización y visualización de información en tiempo real.
