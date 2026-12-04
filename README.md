@@ -74,12 +74,6 @@ El mal uso es **responsabilidad exclusiva del usuario**.
 
 ---
 
-## ✉️ Contacto
-
-> Proyecto desarrollado por **h4ckzu5**  
-> 📧 Telegram: [@h4ckzu5](https://t.me/h4ckzu5)  
-> 🕷 GitHub: [github.com/h4ckzu5](https://github.com/h4ckzu5)
-
 ### 🤝 Colabora con el proyecto
 
 **¡Buscamos colaboradores!**
@@ -87,6 +81,17 @@ El mal uso es **responsabilidad exclusiva del usuario**.
 NEXUS_GEOINT es un proyecto en constante evolución. Invitamos a desarrolladores, entusiastas de la tecnología y personas interesadas a colaborar en su desarrollo, aportar nuevas ideas, proponer mejoras y contribuir a ampliar sus funcionalidades.
 
 Toda contribución, por pequeña que sea, ayuda a que el proyecto siga creciendo.
+
+### 👨‍💻 Equipo del proyecto
+
+- **h4ckzu5** — Creador y desarrollador principal.
+- **WitcheRHash** — Colaborador y responsable de ventas, logística y gestión comercial.
+
+**¿Interesado en colaborar o adquirir NEXUS_GEOINT?**
+
+Contacta directamente con nuestro representante:
+
+- 📩 Telegram: [@WitcheRHash](https://t.me/WitcheRHash)
 
 ### 💖 Apoya el proyecto
 
