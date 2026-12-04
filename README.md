@@ -18,6 +18,7 @@
   <img src="https://img.shields.io/badge/Web%20Interface-7B61FF?style=for-the-badge&logo=googlechrome&logoColor=white">
   <img src="https://img.shields.io/badge/OSINT-FFB000?style=for-the-badge&logo=target&logoColor=black">
 </p>
+
 ---
 
 ## 🎬 DEMO EN VIDEO
