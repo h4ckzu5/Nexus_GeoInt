@@ -90,20 +90,41 @@ Toda contribución, por pequeña que sea, ayuda a que el proyecto siga creciendo
 
 ### 💖 Apoya el proyecto
 
-Si te gusta NEXUS_GEOINT y deseas apoyar su desarrollo, también aceptamos donaciones voluntarias.
+Si te gusta NEXUS_GEOINT y deseas apoyar su desarrollo, aceptamos donaciones voluntarias en criptomonedas.
 
-Tu apoyo contribuye a mantener el proyecto, impulsar nuevas funcionalidades y continuar mejorándolo.
+Tu contribución nos ayuda a mantener el proyecto, desarrollar nuevas funcionalidades y seguir mejorando la plataforma.
 
-#### ₿ Donaciones en Bitcoin (BTC)
+<table>
+<tr>
+<td align="center" width="50%">
 
-<p align="center">
-  <img src="assets/donaciones/btc.jpg" width="300" alt="QR Bitcoin">
-  <br>
-  <strong>Red: Bitcoin (BTC)</strong>
-</p>
+### ₿ Bitcoin (BTC)
 
-**Dirección BTC:**
+<img width="560" height="565" alt="btc" src="https://github.com/user-attachments/assets/48b9f936-e15f-4e02-9e70-e339785f9da5" /> " width="220" alt="QR Bitcoin">
 
-1QBQqo4RoDFkkazBS7iZgQ6X5jadZpoZNq
+**Red: Bitcoin (BTC)**
 
-**¡Gracias por formar parte de esta comunidad!** 🚀
+**Dirección:**
+
+`1QBQqo4RoDFkkazBS7iZgQ6X5jadZpoZNq`
+
+</td>
+<td align="center" width="50%">
+
+### ₮ Tether (USDT)
+
+<img width="560" height="565" alt="usdt-trx" src="https://github.com/user-attachments/assets/a82e9728-3efd-4d33-9951-22c8705f73c4" /> " width="220" alt="QR USDT">
+
+**Red: TRON (TRC20)**
+
+**Dirección:**
+
+`TLWk1DyxomejBggkGgfbeDgVqk6BEw5wxh`
+
+</td>
+</tr>
+</table>
+
+---
+
+**¡Gracias por apoyar el desarrollo de NEXUS_GEOINT!** 💖🚀
