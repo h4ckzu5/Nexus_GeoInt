@@ -77,7 +77,33 @@ El mal uso es **responsabilidad exclusiva del usuario**.
 ## ✉️ Contacto
 
 > Proyecto desarrollado por **h4ckzu5**  
-📧 Telegram: [@h4ckzu5](https://t.me/h4ckzu5)  
-🕷 GitHub: [github.com/h4ckzu5](https://github.com/h4ckzu5)
+> 📧 Telegram: [@h4ckzu5](https://t.me/h4ckzu5)  
+> 🕷 GitHub: [github.com/h4ckzu5](https://github.com/h4ckzu5)
 
- tu dime que puedo agregar o mejorar y pasame el code completo
+### 🤝 Colabora con el proyecto
+
+**¡Buscamos colaboradores!**
+
+NEXUS_GEOINT es un proyecto en constante evolución. Invitamos a desarrolladores, entusiastas de la tecnología y personas interesadas a colaborar en su desarrollo, aportar nuevas ideas, proponer mejoras y contribuir a ampliar sus funcionalidades.
+
+Toda contribución, por pequeña que sea, ayuda a que el proyecto siga creciendo.
+
+### 💖 Apoya el proyecto
+
+Si te gusta NEXUS_GEOINT y deseas apoyar su desarrollo, también aceptamos donaciones voluntarias.
+
+Tu apoyo contribuye a mantener el proyecto, impulsar nuevas funcionalidades y continuar mejorándolo.
+
+#### ₿ Donaciones en Bitcoin (BTC)
+
+<p align="center">
+  <img src="assets/donaciones/btc.jpg" width="300" alt="QR Bitcoin">
+  <br>
+  <strong>Red: Bitcoin (BTC)</strong>
+</p>
+
+**Dirección BTC:**
+
+1QBQqo4RoDFkkazBS7iZgQ6X5jadZpoZNq
+
+**¡Gracias por formar parte de esta comunidad!** 🚀
