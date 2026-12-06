@@ -59,7 +59,7 @@ https://github.com/user-attachments/assets/9fe4e805-89fb-4b95-908d-f7a4982ad7b6
 ## 🖼️ Y para WINDOWS
 tambien esta disponible ya en .exe para usuarios de windows
 
-<img width="1280" height="778" alt="2026-12-05 20 37 35" src="https://github.com/user-attachments/assets/e8fe4342-760a-4bd5-89e2-26c557392a9c" />
+https://github.com/user-attachments/assets/886d07d5-f336-409f-a868-6f502bb8e8d7
 
 ---
 
