@@ -51,6 +51,7 @@ https://github.com/user-attachments/assets/c166e5fb-354c-4010-8ff9-180718af9b2c
 
 ## 🎉🎉Ya tenemos aplicación para MacOS🎉🎉
 Control desde tu equipo: 🖥️ 💻 🍎 utiliza la aplicación de escritorio para macOS mediante su instalador .dmg.
+Compilada y probada en iOS 27.2.1
 
 https://github.com/user-attachments/assets/9fe4e805-89fb-4b95-908d-f7a4982ad7b6
 
@@ -58,6 +59,7 @@ https://github.com/user-attachments/assets/9fe4e805-89fb-4b95-908d-f7a4982ad7b6
 
 ## 🖼️ Y para WINDOWS
 tambien esta disponible ya en .exe para usuarios de windows
+Compilada y probada en Windows 11
 
 https://github.com/user-attachments/assets/886d07d5-f336-409f-a868-6f502bb8e8d7
 
