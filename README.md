@@ -58,7 +58,7 @@ https://github.com/user-attachments/assets/9fe4e805-89fb-4b95-908d-f7a4982ad7b6
 ---
 
 ## 🖼️ Y para WINDOWS
-tambien esta disponible ya en .exe para usuarios de windows
+Tambien esta disponible ya en .exe para usuarios de windows.
 Compilada y probada en Windows 11
 
 https://github.com/user-attachments/assets/886d07d5-f336-409f-a868-6f502bb8e8d7
