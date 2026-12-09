@@ -49,12 +49,16 @@ https://github.com/user-attachments/assets/c166e5fb-354c-4010-8ff9-180718af9b2c
 
 ---
 
-## 🎉🎉Ya tenemos aplicación para MacOS🎉🎉
+## 🎉🎉Ya tenemos aplicación para MacOS .pkg y .dmg 🎉🎉
 
-Control desde tu equipo: 🖥️ 💻 🍎 utiliza la aplicación de escritorio para macOS mediante su instalador .dmg.
+Utiliza la aplicación de escritorio para macOS mediante su instalador .dmg o .dmg.
 Compilada y probada en iOS 27.2.1
 
 https://github.com/user-attachments/assets/9fe4e805-89fb-4b95-908d-f7a4982ad7b6
+
+---
+
+https://github.com/user-attachments/assets/77584c58-8a36-416c-863f-6aa2fdb8a8c3
 
 ---
 
